@@ -1,0 +1,218 @@
+
+body {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.navbar {
+    padding: 1rem 2rem;
+}
+
+.nav-brand-right {
+    margin-left: auto;
+}
+
+.navimg11 {
+    width: 40px;
+    height: auto;
+    display: block;
+}
+
+input::placeholder {
+    font-size: 14px !important;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.meeting-info .text-label {
+    font-size: 0.75rem;
+    color: #aaa;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.meeting-info .text-value {
+    font-size: 0.9rem;
+    color: #fff;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.settings-icon {
+    font-size: 1.5rem;
+    color: #c0c0c0;
+    transition: color 0.2s;
+}
+
+.settings-icon:hover {
+    color: #fff;
+}
+
+.user-profile {
+
+    color: #000;
+    border-radius: 50px;
+    padding: 0.25rem 0.75rem 0.25rem 0.25rem;
+    display: flex;
+    align-items: center;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.user-profile img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 0.5rem;
+    object-fit: cover;
+}
+
+
+main {
+    flex-grow: 1;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-pane {
+    background-color: #2d2d2d;
+    border-radius: 1.5rem;
+    min-height: 40vh;
+    position: relative;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: #555;
+}
+.pane-user-label {
+    position: absolute;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    font-size: 1rem;
+    color: #e0e0e0;
+}
+.tyiu {
+    font-family: 'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-style: normal;
+    font-variant: normal;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 10px;
+    letter-spacing: 0px;
+    color: #3C8CC3;
+    opacity: 1;
+}
+.upomk {
+    color: #332CA5;
+    font-weight: bold;
+}
+.pane-icon {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    font-size: 1.25rem;
+    color: #c0c0c0;
+    transition: color 0.2s;
+}
+
+.pane-icon:hover {
+    color: #fff;
+    text-decoration: none;
+}
+
+.ji1 {
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    margin: 0;
+    padding: 20px;
+    
+}
+
+.rect-container {
+    width: 100%;
+    max-width: 1000px;
+   
+    background-color: transparent;
+   
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+
+}
+
+.rounded-rect {
+    background-color: #555555;
+   
+    border-radius: 8px;
+   
+    height: 40px;
+    
+   
+}
+
+.single-rect {
+    width: 40px;
+  
+}
+
+.group-of-five {
+    display: flex;
+    flex-grow: 1;
+    
+    justify-content: center;
+   
+    max-width: 300px;
+  
+}
+
+.group-of-five .rounded-rect {
+    width: 40px;
+    
+}
+
+.group-of-two {
+    display: flex;
+}
+
+.group-of-two .rounded-rect {
+    width: 40px;
+  
+}
+
+
+@media (max-width: 768px) {
+    .rect-container {
+        flex-wrap: wrap;
+      
+        justify-content: center;
+    }
+
+    .single-rect,
+    .group-of-five,
+    .group-of-two {
+        margin-bottom: 10px;
+    
+    }
+}
+@media (max-width:940px)  {
+    .anuj{
+        display:none;
+    }
+    
+}

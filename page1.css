@@ -1,0 +1,28 @@
+.bg-img {
+    background: url(../page1/Home/Path45.svg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+}
+
+.btn-bg-clr {
+    background-color: #FFFFFF !important;
+}
+
+.btn-out {
+    border: 1px solid #eae7e7 !important;
+}
+
+.text-clr-btn {
+    color: #b9b5b5 !important;
+    font-size: 16px !important;
+}
+
+.btn-clr-2 {
+    background-color: #695FE6 !important;
+}
+
+.last-text {
+    font-size: 12px !important;
+    color: #BAACAC !important;
+}

@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.bg{
+    position: relative;
+    background-image: url(image.1.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    bottom: 70px;
+    width: 100%;
+
+}
+
+.ml{
+    position:absolute;
+    bottom: 350px;
+    left: 180px;
+}
+
+.box{
+    background-color: white;
+    height: 400px;
+    width: 450px;
+    position: relative;
+    top: 250px;
+    left: 450px;
+    border-radius: 20px;
+    box-shadow: 1px 2px 4px #BAB7B729;
+}
+
+.fs{
+    font-size: 12px;
+}

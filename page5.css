@@ -1,0 +1,107 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+
+.preview {
+    margin: 0 auto;
+    background: #f0f3ff;
+    width: 100%;
+    background: url(img1.png);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.app-header {
+   
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+   
+}
+
+
+.logo {
+    color: #332CA5;
+}
+
+#b {
+    color: #3C8CC3;
+    font-weight: 400;
+}
+
+.baap {
+    color: #4a4a8f;
+    font-weight: 400;
+}
+
+.user-profile {
+    background-color: #fff;
+    padding: 5px;
+    border-radius: 30px;
+    gap: 8px;
+}
+
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-image: url(women.jpg);
+}
+
+
+.email-tag {
+    background-color: #8c9eff !important;
+    
+    color: white;
+    font-weight: 500;
+}
+
+.email-tag i {
+    cursor: pointer;
+    font-size: 12px;
+}
+
+
+.custom-primary-btn {
+    background-color: #6200EE;
+    border-color: #6200EE;
+    box-shadow: 0 4px 8px rgba(98, 0, 238, 0.3);
+}
+
+.custom-primary-btn:hover {
+    background-color: #7933f7;
+    border-color: #7933f7;
+}
+
+
+.custom-secondary-btn {
+    color: #6200EE;
+    border-color: #6200EE;
+}
+
+.custom-secondary-btn:hover {
+    background-color: #f0f3ff;
+   
+    color: #6200EE;
+    border-color: #6200EE;
+}
+
+
+.time-input-group .w-60 {
+    width: 60% !important;
+}
+
+.time-input-group .w-40 {
+    width: 40% !important;
+}
+
+
+@media (max-width: 768px) {
+    .footer {
+        display: none;
+    }
+}

@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    background-image: url('img1.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    opacity: 1;
+    height: 55vh;
+
+
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-brand-right {
+    margin-left: auto;
+}
+
+.navimg11 {
+    width: 40px;
+    height: auto;
+    display: block;
+}
+
+.anuj {
+    margin: 0;
+    line-height: 1;
+}
+
+.ba {
+    font-family: 'Figtree', 
+    system-ui, -apple-system, 
+    'Segoe UI', Roboto, 
+    'Helvetica Neue',
+     Arial, sans-serif;
+    font-style: normal;
+    font-variant: normal;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 10px;
+    letter-spacing: 0px;
+    color: #3C8CC3;
+    opacity: 1;
+}
+
+.com {
+    color: #332CA5;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+.hero-img {
+    width: 427px;
+    max-width: 90%;
+    height: auto;
+    display: inline-block;
+    margin: 50px
+}
+
+@media (max-width: 576px) {
+    .hero-img {
+        width: 160px;
+    }
+}
+h5,
+h6 {
+    font-weight: 600;
+}
+
+h5 {
+    margin-bottom: 1.5rem;
+    color: #212529;
+}
+
+.calendar-card {
+    background-color: #ffffff;
+    border-radius: 1.25rem;
+    border: none;
+    min-height: 480px;
+    box-shadow: 10px 10px 10px #BAB7B729;
+}
+
+
+.meeting-card {
+    background-color: #ffffff;
+    border-radius: 1.25rem;
+    border: none;
+}
+
+.meeting-card h6 {
+    color: #2a2a2a;
+}
+
+
+.small-label {
+    font-size: 0.8rem;
+    color: #888;
+    font-weight: 500;
+}
+
+.participants-list {
+    font-size: 0.9rem;
+    color: #555;
+    word-break: break-all;
+}
+
+
+.time-status {
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.time-status .far {
+    font-size: 1rem;
+}
+
+
+.time-status.urgent {
+    color: #E53935;
+   
+}
+
+
+.time-status.normal {
+    color: #555;
+}
+
+.time-status.normal .far {
+    color: #888;
+}
+
+
+.btn-custom-purple {
+    background-color: #7B61FF;
+    border-color: #7B61FF;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 0.5rem 1.25rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.btn-custom-purple:hover {
+    background-color: #6a50e0;
+    border-color: #6a50e0;
+    color: #ffffff;
+}
+
+.badge-offline {
+    background-color: #f1f3f5;
+    color: #868e96;
+    border-radius: 8px;
+    padding: 0.6rem 1.75rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+}

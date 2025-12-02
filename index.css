@@ -1,0 +1,9 @@
+*{
+    margin: 0px;padding: 0px;
+}
+.bg{
+    background-image:url('img1.png');
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}

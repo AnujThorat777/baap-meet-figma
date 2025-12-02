@@ -1,0 +1,59 @@
+:root {
+    --baap-purple: #6b46c1;
+    --baap-light-bg: #f5f7fa;
+    --baap-wave-color: #eff6ff;
+}
+
+.baap-purple {
+    color: var(--baap-purple) !important;
+}
+
+.baap-bg-purple {
+    background-color: var(--baap-purple) !important;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    position: relative;
+        background: url('img1.png') no-repeat center center;
+    background-size: cover;
+}
+
+.wave-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -10;
+}
+
+.wave-background svg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    transform: translateY(20%);
+    fill: var(--baap-wave-color);
+    opacity: 0.8;
+}
+
+#img{
+    vertical-align: middle;
+}
+
+.rounded-xl {
+    border-radius: 1rem !important;
+}
+
+.shadow-2xl {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
+}
+
+.shadow-3xl {
+    box-shadow: 0 35px 60px -15px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
+}
